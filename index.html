@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Vibrant & Clean Portfolio</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Prompt', sans-serif;
+            background-color: #f8fafc; /* พื้นหลังสีฟ้าอมเทาอ่อนๆ สะอาดตา */
+            color: #334155;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="fixed top-0 left-0 w-full bg-white/90 backdrop-blur-md z-50 border-b border-slate-100 shadow-xs">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold tracking-wider text-teal-600 hover:text-teal-700 transition-colors">SOMCHAI.S</a>
+            
+            <nav class="hidden md:flex space-x-8 text-sm font-medium text-slate-600">
+                <a href="#" class="hover:text-teal-600 transition-colors">หน้าแรก</a>
+                <a href="#skills" class="hover:text-teal-600 transition-colors">ทักษะ</a>
+                <a href="#experience" class="hover:text-teal-600 transition-colors">ประสบการณ์</a>
+                <a href="#portfolio" class="hover:text-teal-600 transition-colors">ผลงาน</a>
+                <a href="#contact" class="hover:text-teal-600 transition-colors">ติดต่อฉัน</a>
+            </nav>
+
+            <button id="menu-btn" class="md:hidden text-slate-600 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-100 px-6 py-4 space-y-3 shadow-sm">
+            <a href="#" class="block text-slate-600 hover:text-teal-600">หน้าแรก</a>
+            <a href="#skills" class="block text-slate-600 hover:text-teal-600">ทักษะ</a>
+            <a href="#experience" class="block text-slate-600 hover:text-teal-600">ประสบการณ์</a>
+            <a href="#portfolio" class="block text-slate-600 hover:text-teal-600">ผลงาน</a>
+            <a href="#contact" class="block text-slate-600 hover:text-teal-600">ติดต่อฉัน</a>
+        </div>
+    </header>
+
+    <section class="min-h-screen flex items-center pt-20 px-6 max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-12 items-center w-full">
+            <div class="space-y-6 order-2 md:order-1">
+                <div class="inline-flex items-center space-x-2 bg-teal-50 border border-teal-100 px-3 py-1 rounded-full">
+                    <span class="w-2 h-2 bg-teal-500 rounded-full animate-pulse"></span>
+                    <span class="text-xs font-medium text-teal-700 uppercase tracking-wider">Available for work</span>
+                </div>
+                <h1 class="text-4xl md:text-5xl font-light text-slate-900 leading-tight">
+                    สวัสดีค่ะ ฉันคือ <span class="font-bold text-transparent bg-clip-text bg-gradient-to-r from-teal-600 to-emerald-500">สุภัค</span><br>
+                    เป็น Web Developer & Designer
+                </h1>
+                <p class="text-slate-500 max-w-md leading-relaxed">
+                    ฉันหลงใหลในการสร้างสรรค์เว็บไซต์ที่ <span class="text-teal-600 font-medium">ทันสมัย ใช้งานง่าย</span> และตอบโจทย์ผู้ใช้ มุ่งเน้นดีไซน์ที่ดูดีมีระดับและการเขียนโค้ดที่มีประสิทธิภาพ
+                </p>
+                <div class="flex space-x-4 pt-2">
+                    <a href="#portfolio" class="bg-teal-600 text-white px-6 py-3 text-sm font-medium rounded-lg hover:bg-teal-700 transition-all shadow-md shadow-teal-100 hover:shadow-lg">ดูผลงานของฉัน</a>
+                    <a href="#contact" class="bg-white border border-slate-200 text-slate-700 px-6 py-3 text-sm font-medium rounded-lg hover:bg-slate-50 hover:border-slate-300 transition-all">ติดต่อฉัน</a>
+                </div>
+            </div>
+
+            <div class="order-1 md:order-2 flex justify-center">
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-teal-400 to-orange-300 rounded-2xl transform rotate-6 scale-105 opacity-20 blur-sm"></div>
+                    <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-2xl overflow-hidden bg-white border-4 border-white shadow-xl shadow-slate-200/50">
+                        <img src="S__11739143.jpg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-24 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center md:text-left mb-16">
+                <h2 class="text-2xl font-bold tracking-wide text-slate-900">ทักษะความสามารถ / <span class="text-teal-600 font-light">Skills</span></h2>
+                <div class="w-12 h-1 bg-teal-500 rounded-full mt-3 mx-auto md:mx-0"></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="bg-slate-50 p-6 rounded-xl border border-slate-100 hover:border-teal-200 hover:bg-teal-50/20 transition-all duration-300 group">
+                    <div class="w-10 h-10 bg-teal-100 text-teal-600 rounded-lg flex items-center justify-center font-bold mb-4 group-hover:bg-teal-500 group-hover:text-white transition-colors">📈</div>
+                    <p class="font-bold text-slate-800">Frontend</p>
+                    <p class="text-xs text-slate-500 mt-1.5">HTML, CSS, JavaScript</p>
+                </div>
+                <div class="bg-slate-50 p-6 rounded-xl border border-slate-100 hover:border-emerald-200 hover:bg-emerald-50/20 transition-all duration-300 group">
+                    <div class="w-10 h-10 bg-emerald-100 text-emerald-600 rounded-lg flex items-center justify-center font-bold mb-4 group-hover:bg-emerald-500 group-hover:text-white transition-colors">✨</div>
+                    <p class="font-bold text-slate-800">Frameworks</p>
+                    <p class="text-xs text-slate-500 mt-1.5">React, Tailwind CSS</p>
+                </div>
+                <div class="bg-slate-50 p-6 rounded-xl border border-slate-100 hover:border-orange-200 hover:bg-orange-50/20 transition-all duration-300 group">
+                    <div class="w-10 h-10 bg-orange-100 text-orange-600 rounded-lg flex items-center justify-center font-bold mb-4 group-hover:bg-orange-500 group-hover:text-white transition-colors">🎨</div>
+                    <p class="font-bold text-slate-800">Design Tool</p>
+                    <p class="text-xs text-slate-500 mt-1.5">Figma, Adobe XD</p>
+                </div>
+                <div class="bg-slate-50 p-6 rounded-xl border border-slate-100 hover:border-cyan-200 hover:bg-cyan-50/20 transition-all duration-300 group">
+                    <div class="w-10 h-10 bg-cyan-100 text-cyan-600 rounded-lg flex items-center justify-center font-bold mb-4 group-hover:bg-cyan-500 group-hover:text-white transition-colors">🚀</div>
+                    <p class="font-bold text-slate-800">Other Skills</p>
+                    <p class="text-xs text-slate-500 mt-1.5">Git, Node.js, SQL</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py-24 px-6 max-w-3xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-2xl font-bold tracking-wide text-slate-900">ประสบการณ์ทำงาน / <span class="text-teal-600 font-light">Experience</span></h2>
+            <div class="w-12 h-1 bg-teal-500 rounded-full mt-3 mx-auto"></div>
+        </div>
+
+        <div class="space-y-12 relative before:absolute before:inset-0 before:left-4 md:before:left-1/2 before:w-0.5 before:bg-teal-100">
+            <div class="relative flex flex-col md:flex-row items-start md:justify-between pl-8 md:pl-0">
+                <div class="absolute left-4 md:left-1/2 w-3 h-3 bg-teal-500 rounded-full transform -translate-x-1/2 border-4 border-white shadow-md mt-1.5"></div>
+                <div class="md:w-[45%] md:text-right bg-white md:bg-transparent p-4 md:p-0 rounded-lg shadow-xs md:shadow-none border border-slate-100 md:border-none">
+                    <p class="text-sm font-bold text-teal-600">2024 - ปัจจุบัน</p>
+                    <p class="text-xs font-medium text-slate-400">บริษัท Tech StartUp A</p>
+                </div>
+                <div class="md:w-[45%] mt-2 md:mt-0 bg-white p-5 rounded-xl border border-slate-100 shadow-xs">
+                    <p class="font-bold text-slate-800">Frontend Developer</p>
+                    <p class="text-sm text-slate-500 mt-1">พัฒนาและดูแลระบบหน้าบ้านของเว็บไซต์บริษัทด้วย React และ Tailwind CSS</p>
+                </div>
+            </div>
+
+            <div class="relative flex flex-col md:flex-row items-start md:justify-between pl-8 md:pl-0">
+                <div class="absolute left-4 md:left-1/2 w-3 h-3 bg-orange-400 rounded-full transform -translate-x-1/2 border-4 border-white shadow-md mt-1.5"></div>
+                <div class="md:w-[45%] md:text-right bg-white md:bg-transparent p-4 md:p-0 rounded-lg shadow-xs md:shadow-none border border-slate-100 md:border-none">
+                    <p class="text-sm font-bold text-orange-500">2022 - 2024</p>
+                    <p class="text-xs font-medium text-slate-400">บริษัท Agency B</p>
+                </div>
+                <div class="md:w-[45%] mt-2 md:mt-0 bg-white p-5 rounded-xl border border-slate-100 shadow-xs">
+                    <p class="font-bold text-slate-800">Web Designer / UX/UI</p>
+                    <p class="text-sm text-slate-500 mt-1">ออกแบบโครงร่างและหน้าตาเว็บไซต์ (Wireframe & UI) ของลูกค้าให้ใช้งานง่าย</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="py-24 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center md:text-left mb-16">
+                <h2 class="text-2xl font-bold tracking-wide text-slate-900">ผลงานล่าสุด / <span class="text-teal-600 font-light">Portfolio</span></h2>
+                <div class="w-12 h-1 bg-teal-500 rounded-full mt-3 mx-auto md:mx-0"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-slate-50 rounded-2xl overflow-hidden border border-slate-100 hover:border-teal-100 group shadow-xs hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+                    <div class="h-48 overflow-hidden bg-slate-200 relative">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=600" alt="Project 1" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-teal-600/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    </div>
+                    <div class="p-6 space-y-2">
+                        <span class="text-xs font-bold tracking-wider text-teal-600 bg-teal-50 px-2 py-0.5 rounded-sm">Web Development</span>
+                        <h3 class="font-bold text-slate-900 pt-1">E-Commerce Website</h3>
+                        <p class="text-xs text-slate-500 leading-relaxed">ระบบร้านค้าออนไลน์จำลอง พร้อมระบบตะกร้าสินค้าและหน้าชำระเงินที่คลีนตา</p>
+                    </div>                                                                                                                                                                           
+                </div>
+
+                <div class="bg-slate-50 rounded-2xl overflow-hidden border border-slate-100 hover:border-orange-100 group shadow-xs hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+                    <div class="h-48 overflow-hidden bg-slate-200 relative">
+                        <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&q=80&w=600" alt="Project 2" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-orange-600/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    </div>
+                    <div class="p-6 space-y-2">
+                        <span class="text-xs font-bold tracking-wider text-orange-600 bg-orange-50 px-2 py-0.5 rounded-sm">UI/UX Design</span>
+                        <h3 class="font-bold text-slate-900 pt-1">Travel Mobile App</h3>
+                        <p class="text-xs text-slate-500 leading-relaxed">ออกแบบแอปพลิเคชันสำหรับสายท่องเที่ยว เน้นความมินิมอลและค้นหาง่าย</p>
+                    </div>
+                </div>
+
+                <div class="bg-slate-50 rounded-2xl overflow-hidden border border-slate-100 hover:border-cyan-100 group shadow-xs hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+                    <div class="h-48 overflow-hidden bg-slate-200 relative">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=600" alt="Project 3" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-cyan-600/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    </div>
+                    <div class="p-6 space-y-2">
+                        <span class="text-xs font-bold tracking-wider text-cyan-600 bg-cyan-50 px-2 py-0.5 rounded-sm">Web Design</span>
+                        <h3 class="font-bold text-slate-900 pt-1">Corporate Landing Page</h3>
+                        <p class="text-xs text-slate-500 leading-relaxed">หน้าแลนดิ้งเพจสไตล์มินิมอลสำหรับบริษัทที่ต้องการความน่าเชื่อถือ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 px-6 max-w-4xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-2xl font-bold tracking-wide text-slate-900">ติดต่อฉัน / <span class="text-teal-600 font-light">Contact Me</span></h2>
+            <div class="w-12 h-1 bg-teal-500 rounded-full mt-3 mx-auto"></div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-12 bg-white p-8 md:p-12 rounded-2xl border border-slate-100 shadow-xl shadow-slate-100">
+            <div class="space-y-6 flex flex-col justify-between">
+                <div class="space-y-4">
+                    <h3 class="text-xl font-bold text-slate-800">มาสร้างสรรค์ผลงานร่วมกัน!</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed">หากคุณมีไอเดียเจ๋งๆ โปรเจกต์ที่น่าสนใจ หรือต้องการเพื่อนร่วมงาน มาร่วมพูดคุยและเปลี่ยนไอเดียให้กลายเป็นจริงกันได้เลย</p>
+                </div>
+                
+                <div class="space-y-4 text-sm text-slate-600 bg-slate-50 p-5 rounded-xl border border-slate-100">
+                    <p class="flex items-center"><span class="font-bold w-20 text-teal-600">ที่อยู่:</span> อุบลราชธานี</p>
+                    <p class="flex items-center"><span class="font-bold w-20 text-teal-600">Email:</span> exampl@gmail.com</p>
+                    <p class="flex items-center"><span class="font-bold w-20 text-teal-600">โทรสัพท์:</span>096-322-5471</p>
+                </div>
+            </div>
+
+            <form class="space-y-4" onsubmit="event.preventDefault(); alert('ส่งข้อความสำเร็จ! (นี่คือระบบจำลอง)');">
+                <div>
+                    <label class="block text-xs font-bold text-slate-400 uppercase mb-1.5">ชื่อของคุณ</label>
+                    <input type="text" required class="w-full border border-slate-200 px-4 py-2.5 text-sm rounded-lg bg-white focus:outline-none focus:border-teal-500 focus:ring-2 focus:ring-teal-50/50 transition-all">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-400 uppercase mb-1.5">อีเมล</label>
+                    <input type="email" required class="w-full border border-slate-200 px-4 py-2.5 text-sm rounded-lg bg-white focus:outline-none focus:border-teal-500 focus:ring-2 focus:ring-teal-50/50 transition-all">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-400 uppercase mb-1.5">ข้อความ</label>
+                    <textarea rows="4" required class="w-full border border-slate-200 px-4 py-2.5 text-sm rounded-lg bg-white focus:outline-none focus:border-teal-500 focus:ring-2 focus:ring-teal-50/50 transition-all"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-teal-600 text-white text-sm font-bold py-3 rounded-lg hover:bg-teal-700 hover:shadow-lg hover:shadow-teal-100 transition-all cursor-pointer">ส่งข้อความ</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-8 border-t border-slate-100 bg-white text-center text-xs text-slate-400">
+        <p>© 2026 SOMCHAI. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
